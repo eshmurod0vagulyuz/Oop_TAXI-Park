@@ -150,10 +150,10 @@ def phone_manager(phone: Phone):
         elif tanlov == "7":
             phone.delete_sms()
         elif tanlov == "8":
-            print("\nDastur tugadi.")
+            print("\n Dastur tugadi.")
             break
         else:
-            print("Noto‘g‘ri tanlov!\n")
+            print(" Noto‘g‘ri tanlov!\n")
 
 
 my_phone = Phone("User1")
